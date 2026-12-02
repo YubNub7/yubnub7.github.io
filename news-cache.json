@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:03:20.591617+00:00",
+  "updated": "2026-12-02T00:54:30.181629+00:00",
   "items": [
     {
       "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -26,14 +26,6 @@
       "tag": "Security"
     },
     {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "pubDate": "Tue, 24 Nov 2026 12:30:05 +0000",
-      "description": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
-    {
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "pubDate": "Tue, 10 Nov 2026 21:55:03 +0000",
@@ -42,10 +34,10 @@
       "tag": "Security"
     },
     {
-      "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
-      "link": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
-      "pubDate": "Thu, 19 Nov 2026 20:29:46 +0000",
-      "description": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "pubDate": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "feedName": "Ars Technica",
       "tag": "Tech"
     },
@@ -58,10 +50,18 @@
       "tag": "Security"
     },
     {
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "pubDate": "Fri, 20 Nov 2026 20:59:08 +0000",
-      "description": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
+      "description": "\"We made our accounting folks extremely ecstatic.\"",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
       "feedName": "Ars Technica",
       "tag": "Tech"
     }
