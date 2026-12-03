@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:54:30.181629+00:00",
+  "updated": "2026-12-03T06:01:31.631996+00:00",
   "items": [
     {
       "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -26,10 +26,10 @@
       "tag": "Security"
     },
     {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "pubDate": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data brea",
       "feedName": "Krebs on Security",
       "tag": "Security"
     },
