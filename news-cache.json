@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-03T06:01:31.631996+00:00",
+  "updated": "2026-12-04T14:11:22.798744+00:00",
   "items": [
-    {
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "pubDate": "Wed, 25 Nov 2026 18:38:29 +0000",
-      "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
     {
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
@@ -38,6 +30,14 @@
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "pubDate": "Tue, 01 Dec 2026 19:17:08 +0000",
       "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "pubDate": "Thu, 03 Dec 2026 19:28:02 +0000",
+      "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
       "feedName": "Ars Technica",
       "tag": "Tech"
     },
