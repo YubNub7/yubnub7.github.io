@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:31:45.916608+00:00",
+  "updated": "2026-12-09T19:50:01.553977+00:00",
   "items": [
     {
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -10,10 +10,18 @@
       "tag": "Security"
     },
     {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "pubDate": "Wed, 11 Nov 2026 18:06:01 +0000",
-      "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three mon",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "pubDate": "Wed, 09 Dec 2026 19:24:38 +0000",
+      "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The ",
       "feedName": "Krebs on Security",
       "tag": "Security"
     },
@@ -24,6 +32,14 @@
       "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data brea",
       "feedName": "Krebs on Security",
       "tag": "Security"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "pubDate": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
     },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -48,22 +64,6 @@
       "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore",
       "feedName": "Krebs on Security",
       "tag": "Security"
-    },
-    {
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
-      "description": "\"We made our accounting folks extremely ecstatic.\"",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
-      "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
     }
   ]
 }
