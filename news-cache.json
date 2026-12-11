@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-10T21:48:30.021337+00:00",
+  "updated": "2026-12-11T22:44:41.649053+00:00",
   "items": [
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "pubDate": "Wed, 18 Nov 2026 02:52:04 +0000",
-      "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability in",
-      "feedName": "Krebs on Security",
-      "tag": "Security"
-    },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -50,18 +42,26 @@
       "tag": "Tech"
     },
     {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "pubDate": "Thu, 03 Dec 2026 19:28:02 +0000",
-      "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
-    {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "pubDate": "Sat, 21 Nov 2026 00:36:39 +0000",
       "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore",
+      "feedName": "Krebs on Security",
+      "tag": "Security"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "pubDate": "Fri, 11 Dec 2026 21:21:37 +0000",
+      "description": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting",
       "feedName": "Krebs on Security",
       "tag": "Security"
     }
