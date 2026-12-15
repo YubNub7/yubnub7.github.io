@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:45:11.362470+00:00",
+  "updated": "2026-12-15T00:11:21.835911+00:00",
   "items": [
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -26,14 +26,6 @@
       "tag": "Security"
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "pubDate": "Tue, 08 Dec 2026 19:44:47 +0000",
-      "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
-    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "pubDate": "Thu, 10 Dec 2026 21:02:53 +0000",
@@ -48,6 +40,14 @@
       "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore",
       "feedName": "Krebs on Security",
       "tag": "Security"
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "pubDate": "Mon, 14 Dec 2026 21:38:06 +0000",
+      "description": "The NemesIIS fallout is still very much in play.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
