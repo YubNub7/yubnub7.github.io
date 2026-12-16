@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T01:49:06.941045+00:00",
+  "updated": "2026-12-16T16:36:29.208687+00:00",
   "items": [
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "pubDate": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and th",
+      "feedName": "Krebs on Security",
+      "tag": "Security"
+    },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -32,14 +40,6 @@
       "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
       "feedName": "Ars Technica",
       "tag": "Tech"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "pubDate": "Sat, 21 Nov 2026 00:36:39 +0000",
-      "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore",
-      "feedName": "Krebs on Security",
-      "tag": "Security"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
