@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:52:20.826574+00:00",
+  "updated": "2026-12-19T11:22:00.417795+00:00",
   "items": [
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -8,14 +8,6 @@
       "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and th",
       "feedName": "Krebs on Security",
       "tag": "Security"
-    },
-    {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "pubDate": "Wed, 09 Dec 2026 19:24:38 +0000",
-      "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
     },
     {
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -34,18 +26,26 @@
       "tag": "Security"
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "pubDate": "Thu, 10 Dec 2026 21:02:53 +0000",
-      "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "feedName": "Ars Technica",
-      "tag": "Tech"
-    },
-    {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "pubDate": "Mon, 14 Dec 2026 21:38:06 +0000",
       "description": "The NemesIIS fallout is still very much in play.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "pubDate": "Fri, 18 Dec 2026 22:55:08 +0000",
+      "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "feedName": "Ars Technica",
+      "tag": "Tech"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "pubDate": "Fri, 18 Dec 2026 17:23:52 +0000",
+      "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
       "feedName": "Ars Technica",
       "tag": "Tech"
     },
