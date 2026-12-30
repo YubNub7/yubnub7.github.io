@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:24:08.933525+00:00",
+  "updated": "2026-12-30T13:31:05.091662+00:00",
   "items": [
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -10,10 +10,10 @@
       "tag": "Security"
     },
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The ",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "pubDate": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everyt",
       "feedName": "Krebs on Security",
       "tag": "Security"
     },
